@@ -1,0 +1,52 @@
+.student-list {
+  width: 80%;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.student-list h2 {
+  margin-bottom: 15px;
+  text-align: center;
+  color: #007bff;
+}
+
+.student-list-items {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+}
+
+.student-card {
+  background-color: #f6f8f8;
+  margin-bottom: 15px;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.student-card:hover {
+  transform: scale(1.02);
+}
+
+.student-card p {
+  margin: 5px 0;
+  font-size: 15px;
+  color: #333;
+}
+
+.student-card .label {
+  font-weight: bold;
+  color: #555;
+}
+
+.student-card .email {
+  color: #007bff;
+  font-weight: 500;
+}
+
+.empty {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
